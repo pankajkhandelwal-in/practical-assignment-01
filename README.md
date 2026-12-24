@@ -128,7 +128,7 @@ recommendations can be considered:
   with coupon acceptance, such as the presence of children
   for Coffee House coupons.
   
-  ## Limitations
+## Limitations
 
 The following limitations should be considered when
 interpreting the findings:
